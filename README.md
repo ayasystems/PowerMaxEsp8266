@@ -1,8 +1,3 @@
-# PowerMaxEsp8266
-PowerMax gateway ESP8266
-
-![image](https://github.com/ayasystems/PowerMaxEsp8266/assets/7864168/33828593-8d9b-4c4f-94fd-ac02a5eb6fa0)
-
 > [!IMPORTANT]
 > # 🚀 NEW VERSION AVAILABLE — PowerMaxEsp8266 V2
 >
@@ -16,6 +11,13 @@ PowerMax gateway ESP8266
 >
 > ---
 > **🇪🇸 Nueva versión disponible:** Este repositorio ya no se actualiza. El nuevo desarrollo completo en PlatformIO está en **[PowerMaxEsp8266-V2](https://github.com/ayasystems/PowerMaxEsp8266-V2)** ([README en Español](https://github.com/ayasystems/PowerMaxEsp8266-V2/blob/main/README.es.md) · [Flasheador Web USB](https://ayasystems.github.io/PowerMaxEsp8266-V2/)).
+
+# PowerMaxEsp8266
+PowerMax gateway ESP8266
+
+![image](https://github.com/ayasystems/PowerMaxEsp8266/assets/7864168/33828593-8d9b-4c4f-94fd-ac02a5eb6fa0)
+
+
 
 ---
 
